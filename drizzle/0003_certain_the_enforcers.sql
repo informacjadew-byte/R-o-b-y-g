@@ -1,0 +1,1 @@
+ALTER TABLE `saved_investments` ADD `buildingRule` varchar(64) DEFAULT 'dot_1' NOT NULL;

@@ -1,0 +1,22 @@
+CREATE TABLE `apartments` (
+	`id` int AUTO_INCREMENT NOT NULL,
+	`investmentUrl` varchar(512) NOT NULL,
+	`investmentTitle` varchar(255),
+	`number` varchar(64) NOT NULL,
+	`areaUsable` int,
+	`floor` int,
+	`rooms` int,
+	`priceTotal` int,
+	`pricePerM2` int,
+	`priceLowest30days` int,
+	`status` varchar(64),
+	`url` varchar(512),
+	`pdfUrl` varchar(512),
+	`gardenArea` int,
+	`balconyArea` int,
+	`terraceArea` int,
+	`loggiaArea` int,
+	`createdAt` timestamp NOT NULL DEFAULT (now()),
+	`updatedAt` timestamp NOT NULL DEFAULT (now()) ON UPDATE CURRENT_TIMESTAMP,
+	CONSTRAINT `apartments_id` PRIMARY KEY(`id`)
+);
